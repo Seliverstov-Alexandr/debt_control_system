@@ -22,6 +22,8 @@ build/
 # =========================
 
 .env
+.env.*
+!.env.example
 
 # =========================
 # Testing / coverage
@@ -65,3 +67,9 @@ Thumbs.db
 reports/*.xlsx
 reports/*.csv
 reports/*.pdf
+# Database files
+*.sql
+!dataset.sql
+*.dump
+*.backup
+*.bak
